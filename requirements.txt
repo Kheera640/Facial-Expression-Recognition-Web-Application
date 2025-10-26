@@ -1,0 +1,8 @@
+flask==2.3.3
+tensorflow
+keras
+pillow
+numpy
+opencv-python
+requests
+
